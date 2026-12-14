@@ -1,4 +1,4 @@
-Project Transparency Analyzer
+# Project Transparency Analyzer
 
 **Live Tool:** [https://project-transparency-analyzer.netlify.app](https://project-transparency-analyzer.netlify.app)
 
